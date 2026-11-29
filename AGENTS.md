@@ -2,15 +2,14 @@
 
 ## Writing style
 
-Apply these rules to all prose you write, including documentation, commit messages, pull request descriptions, reports, and replies.
+Apply these rules to documentation, commit messages, pull request descriptions, reports, and replies.
 
-Use ASD-STE100 Simplified Technical English for technical text:
-
-- Use approved words only. Each word has one meaning.
-- Use one term for each idea. Do not use different terms for the same thing.
-- Write short sentences. Keep instructions to 20 words or fewer.
-- Use active voice. Write "Turn the switch", not "The switch must be turned".
-- Write short paragraphs. Keep one topic in each paragraph.
+- Use simple, precise words.
+- Use one term for each concept.
+- Write short sentences.
+- Use active voice.
+- Keep one topic in each paragraph.
+- Remove filler, hedging, and rhetorical language.
 
 ## Automated tests
 
