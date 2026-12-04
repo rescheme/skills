@@ -2,8 +2,8 @@
   "mcpServers": {
     "paper-rescheme": {
       "url": "https://mcp.paper.design",
-      "tokenScope": "user",
-      "description": "Paper remote MCP for Rescheme. Sign in with your Rescheme Paper account."
+      "tokenScope": "org",
+      "description": "Paper remote MCP for Rescheme. Connect the Rescheme Paper service account."
     }
   }
 }
