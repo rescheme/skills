@@ -2,9 +2,9 @@
   "requiredPlugins": [
     {
       "source": "git-subdir",
-      "url": "https://github.com/rescheme/skills.git",
+      "url": "https://github.com/rescheme/devin-plugins.git",
       "path": "plugins/paper-remote",
-      "sha": "9047270a44cecf5f7fee01a5d41c88ee6e47165b"
+      "sha": "3b5bbac6cc1d815a723cb71c38a2f45a2d0a24e3"
     }
   ]
 }
