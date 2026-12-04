@@ -4,7 +4,7 @@
 
 This plugin declares the `paper-rescheme` remote MCP server.
 The server URL is `https://mcp.paper.design`.
-The server uses `tokenScope: "user"`.
+The server uses `tokenScope: "org"`.
 
 ## Account separation
 
@@ -16,12 +16,13 @@ The name `paper-rescheme` keeps your Rescheme Paper login separate from other Pa
 1. Open the Devin MCP settings.
 2. Find `paper-rescheme`.
 3. Select Connect.
-4. Sign in with your Rescheme Paper account.
+4. Sign in with the Rescheme Paper service account.
 5. Confirm access to the Rescheme Paper team before you edit design files.
 
 ## Data notice
 
-Each member connects their own Rescheme Paper account.
+The organization shares the Rescheme Paper service account connection.
+Members do not connect their personal Paper accounts.
 Paper receives session context that you send to the MCP server.
 Use Paper only for design work that may use that context.
 
