@@ -5,6 +5,12 @@
       "url": "https://github.com/rescheme/devin-plugins.git",
       "path": "plugins/paper-remote",
       "sha": "3b5bbac6cc1d815a723cb71c38a2f45a2d0a24e3"
+    },
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/rescheme/devin-plugins.git",
+      "path": "plugins/dokploy-rescheme",
+      "sha": "ef9ff1764909a8f9a6634ab925195031216d8452"
     }
   ]
 }
